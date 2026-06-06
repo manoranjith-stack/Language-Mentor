@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Language Mentor",
+  "description": "A sophisticated AI companion that simplifies technical concepts into various Tamil dialects using relatable local analogies and voice explanations.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
